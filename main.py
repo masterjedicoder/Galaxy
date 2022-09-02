@@ -241,7 +241,7 @@ class MainWidget(RelativeLayout):
             
             if last_x <= start_index:
                 r = 1
-            if last_x >= end_index:
+            if last_x >= end_index - 1:
                 r = 2
 
             self.tiles_coordinates.append((last_x, last_y))
